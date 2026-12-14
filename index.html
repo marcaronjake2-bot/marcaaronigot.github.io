@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Marc Aaron M. Igot | ROTC Officer Portfolio</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Arial,sans-serif}
+  body{background:#07130c;color:#fff;line-height:1.6}
+  a{color:#22c55e;text-decoration:none}
+  header{padding:20px 5%;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;background:#07130c;z-index:10;border-bottom:1px solid #14532d}
+  header b{font-size:22px} header b span{color:#22c55e}
+  nav a{margin-left:20px;color:#cbd5e1;font-weight:600}
+  nav a:hover{color:#22c55e}
+  .hero{padding:80px 5%;display:flex;flex-wrap:wrap;align-items:center;gap:40px;justify-content:center;text-align:left}
+  .hero-text{max-width:550px}
+  .hero-text small{color:#22c55e;letter-spacing:2px;font-weight:700}
+  .hero-text h1{font-size:48px;line-height:1.1;margin:10px 0}
+  .hero-text h1 span{color:#22c55e}
+  .hero-text p{color:#cbd5e1;margin:15px 0 25px}
+  .badge{display:inline-block;background:#14532d;color:#bbf7d0;padding:6px 14px;border-radius:20px;font-size:13px;font-weight:700;margin-bottom:10px;border:1px solid #22c55e}
+  .btn{display:inline-block;background:#22c55e;color:#07130c;padding:12px 24px;border-radius:30px;font-weight:700;margin-right:10px}
+  .btn-outline{background:transparent;color:#fff;border:2px solid #22c55e}
+  /* SAME SIZE AS YOUR PICTURE - NOT CIRCLE */
+  .hero-img img{
+    width:300px;
+    height:400px;
+    object-fit:cover;
+    border-radius:15px;
+    border:5px solid #22c55e;
+    box-shadow:0 0 30px rgba(34,197,94,.45);
+  }
+  section{padding:60px 5%;max-width:1100px;margin:auto}
+  h2{font-size:32px;margin-bottom:10px;text-align:center}
+  h2 span{color:#22c55e}
+  .subtitle{text-align:center;color:#94a3b8;margin-bottom:35px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+  .card{background:#10281a;padding:25px;border-radius:15px;transition:.3s;border:1px solid #1e3a2a}
+  .card:hover{transform:translateY(-5px);border:1px solid #22c55e}
+  .card h3{margin-bottom:10px;color:#22c55e}
+  .card p{color:#cbd5e1;font-size:15px}
+  .skill-bar{background:#1e3a2a;height:10px;border-radius:10px;margin:8px 0 18px;overflow:hidden}
+  .skill-bar div{background:#22c55e;height:100%}
+  .project-img{height:140px;background:linear-gradient(135deg,#22c55e,#15803d);border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:50px;margin-bottom:15px}
+  .contact-box{background:#10281a;padding:30px;border-radius:15px;text-align:center;border:1px solid #1e3a2a}
+  .contact-box input,.contact-box textarea{width:100%;padding:12px;margin:8px 0;border-radius:8px;border:none;background:#07130c;color:#fff;border:1px solid #1e3a2a}
+  footer{text-align:center;padding:25px;color:#94a3b8;border-top:1px solid #14532d}
+  @media(max-width:700px){.hero-text h1{font-size:36px}.hero{text-align:center}.hero-img img{width:280px;height:360px}}
+</style>
+</head>
+<body>
+
+<header>
+  <b>Marc Aaron<span>.</span></b>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <div class="hero-text">
+    <small>HELLO, I'M</small>
+    <h1>Marc Aaron<br><span>M. Igot</span></h1>
+    <div class="badge">🎖️ ROTC OFFICER</div>
+    <p>A dedicated ROTC Officer from Danao City, Cebu. Committed to leadership, discipline, and service. Aspiring to inspire others through dedication, teamwork, and excellence.</p>
+    <a class="btn" href="#projects">View My Work</a>
+    <a class="btn btn-outline" href="#contact">Contact Me</a>
+  </div>
+  <div class="hero-img">
+    <!-- Make sure your picture is named profile.jpg -->
+    <img src="profile.jpg" alt="Marc Aaron M. Igot">
+  </div>
+</div>
+
+<section id="about">
+  <h2>About <span>Me</span></h2>
+  <p class="subtitle">Get to know me</p>
+  <div class="grid">
+    <div class="card"><h3>🎖️ Who Am I?</h3><p>I'm Marc Aaron M. Igot, an ROTC Officer who values discipline, respect, and leadership. I believe in leading by example.</p></div>
+    <div class="card"><h3>🎯 My Mission</h3><p>To serve with honor, develop strong leadership skills, and help train and guide fellow cadets to become responsible citizens.</p></div>
+    <div class="card"><h3>📍 Location</h3><p>Danao City, Central Visayas, Philippines<br>ROTC Officer | Student Leader</p></div>
+  </div>
+</section>
+
+<section id="skills">
+  <h2>My <span>Skills</span></h2>
+  <p class="subtitle">What I can do</p>
+  <p>Leadership & Discipline</p><div class="skill-bar"><div style="width:95%"></div></div>
+  <p>Teamwork & Drill</p><div class="skill-bar"><div style="width:90%"></div></div>
+  <p>Public Speaking / Command</p><div class="skill-bar"><div style="width:85%"></div></div>
+</section>
+
+<section id="projects">
+  <h2>My <span>Journey</span></h2>
+  <p class="subtitle">My ROTC experience</p>
+  <div class="grid">
+    <div class="card"><div class="project-img">🎖️</div><h3>ROTC Officer</h3><p>Serving as an ROTC Officer, leading formations, training cadets, and upholding discipline and honor.</p><br><a href="#">Learn More →</a></div>
+    <div class="card"><div class="project-img">👥</div><h3>Leadership Training</h3><p>Participated in leadership and drill training, developing command presence and teamwork.</p><br><a href="#">Learn More →</a></div>
+    <div class="card"><div class="project-img">🌐</div><h3>My Portfolio Website</h3><p>This website! A personal portfolio built with HTML & CSS and published on GitHub Pages.</p><br><a href="#">Learn More →</a></div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact <span>Me</span></h2>
+  <p class="subtitle">Let's connect</p>
+  <div class="contact-box">
+    <p><b>Marc Aaron M. Igot</b></p>
+    <p>ROTC Officer | Danao City, Cebu</p>
+    <p>Email: <b>your-email@gmail.com</b></p>
+    <p>Facebook: <b>Marc Aaron M. Igot</b></p>
+    <p>GitHub: <b>marcaaronigot.github.io</b></p>
+    <br>
+    <input type="text" placeholder="Your Name">
+    <input type="email" placeholder="Your Email">
+    <textarea rows="4" placeholder="Your Message"></textarea>
+    <br><a class="btn" href="#">Send Message</a>
+  </div>
+</section>
+
+<footer>© 2026 Marc Aaron M. Igot. ROTC Officer | Made with 💚</footer>
+
+<script>
+  document.querySelectorAll('a[href^="#"]').forEach(a=>{
+    a.addEventListener('click',e=>{
+      const target=document.querySelector(a.getAttribute('href'));
+      if(target){e.preventDefault();target.scrollIntoView({behavior:'smooth'})}
+    })
+  })
+</script>
+</body>
+</html>
